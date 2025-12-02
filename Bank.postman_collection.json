@@ -42,6 +42,40 @@
 			"response": []
 		},
 		{
+			"name": "Bank details Copy",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "{{API_key}}",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{Url}}/v1/banks/CNRB0002737",
+					"host": [
+						"{{Url}}"
+					],
+					"path": [
+						"v1",
+						"banks",
+						"CNRB0002737"
+					]
+				}
+			},
+			"response": []
+		},
+		{
 			"name": "create",
 			"request": {
 				"auth": {
