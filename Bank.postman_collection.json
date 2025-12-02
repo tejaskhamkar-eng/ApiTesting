@@ -1,0 +1,177 @@
+{
+	"info": {
+		"_postman_id": "e35c82b0-a9b6-4fc4-b578-c08d06c752d9",
+		"name": "Bank",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "42428291",
+		"_collection_link": "https://dfv333.postman.co/workspace/dfv-Workspace~229d0be9-6392-43a6-85ac-d619c9143507/collection/42428291-e35c82b0-a9b6-4fc4-b578-c08d06c752d9?action=share&source=collection_link&creator=42428291"
+	},
+	"item": [
+		{
+			"name": "Bank details",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "{{API_key}}",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{Url}}/v1/banks/CNRB0002737",
+					"host": [
+						"{{Url}}"
+					],
+					"path": [
+						"v1",
+						"banks",
+						"CNRB0002737"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "{{API_key}}",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "account_holder_name",
+							"value": "bhaskar",
+							"type": "text"
+						},
+						{
+							"key": "account_ifsc",
+							"value": "CNRB0002737",
+							"type": "text"
+						},
+						{
+							"key": "account_number",
+							"value": "27378987636",
+							"type": "text"
+						},
+						{
+							"key": "account_type",
+							"value": "savings",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{Url}}/v1/customers/CU0034C15KROLA/bank_accounts/",
+					"host": [
+						"{{Url}}"
+					],
+					"path": [
+						"v1",
+						"customers",
+						"CU0034C15KROLA",
+						"bank_accounts",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Retrieve",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "{{API_key}}",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{Url}}/v1/customers/CU0034B8UI7NXC/bank_accounts/BA0098JWXE6BRJ",
+					"host": [
+						"{{Url}}"
+					],
+					"path": [
+						"v1",
+						"customers",
+						"CU0034B8UI7NXC",
+						"bank_accounts",
+						"BA0098JWXE6BRJ"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "List of banks of a particular customer",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "{{API_key}}",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{Url}}/v1/customers/CU0043SGQQJFCQ/bank_accounts",
+					"host": [
+						"{{Url}}"
+					],
+					"path": [
+						"v1",
+						"customers",
+						"CU0043SGQQJFCQ",
+						"bank_accounts"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
