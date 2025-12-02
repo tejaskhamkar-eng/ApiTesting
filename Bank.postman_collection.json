@@ -137,6 +137,67 @@
 			"response": []
 		},
 		{
+			"name": "create Copy",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "username",
+							"value": "{{API_key}}",
+							"type": "string"
+						},
+						{
+							"key": "password",
+							"value": "",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "urlencoded",
+					"urlencoded": [
+						{
+							"key": "account_holder_name",
+							"value": "bhaskar",
+							"type": "text"
+						},
+						{
+							"key": "account_ifsc",
+							"value": "CNRB0002737",
+							"type": "text"
+						},
+						{
+							"key": "account_number",
+							"value": "27378987636",
+							"type": "text"
+						},
+						{
+							"key": "account_type",
+							"value": "savings",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "{{Url}}/v1/customers/CU0034C15KROLA/bank_accounts/",
+					"host": [
+						"{{Url}}"
+					],
+					"path": [
+						"v1",
+						"customers",
+						"CU0034C15KROLA",
+						"bank_accounts",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
 			"name": "Retrieve",
 			"request": {
 				"auth": {
